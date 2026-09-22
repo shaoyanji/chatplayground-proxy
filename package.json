@@ -1,0 +1,31 @@
+{
+  "name": "chatplayground-proxy",
+  "version": "1.0.0",
+  "description": "OpenAI-compatible local API proxy and Model Context Protocol (MCP) server for ChatPlayground AI (Claude Sonnet 5, DeepSeek R1, GPT Image 2)",
+  "main": "bin/cli.js",
+  "bin": {
+    "chatplayground-proxy": "bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js server",
+    "mcp": "node bin/cli.js mcp"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shaoyanji/chatplayground-proxy.git"
+  },
+  "keywords": [
+    "chatplayground",
+    "openai-proxy",
+    "mcp-server",
+    "model-context-protocol",
+    "claude-sonnet-5",
+    "deepseek-r1",
+    "gpt-image-2",
+    "aider",
+    "cline",
+    "cursor"
+  ],
+  "author": "Shao-Yan Ji",
+  "license": "MIT"
+}
